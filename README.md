@@ -43,7 +43,7 @@ The backend logic uses Hugging Face's *Food101 ViT model*
 Clone the repo:
 
  bash
-git clone https://github.com/your-username/food-ai-app.git
+git clone https://github.com/anandanmanisha/food-ai-app.git
 cd food-ai-app
 
 
