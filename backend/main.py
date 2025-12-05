@@ -9,7 +9,7 @@ from PIL import Image
 import torch
 import google.generativeai as genai
 
-# Load environment variables
+# Load environment variables_
 load_dotenv()
 NUTRITIONIX_APP_ID = os.getenv("NUTRITIONIX_APP_ID")
 NUTRITIONIX_API_KEY = os.getenv("NUTRITIONIX_API_KEY")
